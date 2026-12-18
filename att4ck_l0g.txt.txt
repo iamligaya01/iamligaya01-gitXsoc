@@ -1,10 +1,10 @@
-Dec.17 09:10:12 Failed login for admin from 192.168.1.10
-Dec.17 09:10:15 Failed login for root from 192.168.1.10
-Dec.17 09:10:20 Failed login for user from 192.168.1.10
-Dec.17 09:11:05 Successful login for admin from 192.168.1.10
-Dec.17 09:11:30 Admin executed sudo command
-Dec.17 09:12:10 Suspicious file uploaded to server
-Dec.17 09:13:45 Connection to unknown IP 10.0.0.50
-Dec.17 09:14:00 Possible data exfiltration detected
-Dec.17 09:15:20 Antivirus disabled
-Dec.17 09:16:00 System reboot initiated
+Dec.18 09:10:12 Failed login for admin from 192.168.1.10
+Dec.18 09:10:15 Failed login for root from 192.168.1.10
+Dec.18 09:10:20 Failed login for user from 192.168.1.10
+Dec.18 09:11:05 Successful login for admin from 192.168.1.10
+Dec.18 09:11:30 Admin executed sudo command
+Dec.18 09:12:10 Suspicious file uploaded to server
+Dec.18 09:13:45 Connection to unknown IP 10.0.0.50
+Dec.18 09:14:00 Possible data exfiltration detected
+Dec.18 09:15:20 Antivirus disabled
+Dec.18 09:16:00 System reboot initiated
